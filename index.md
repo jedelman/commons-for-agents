@@ -11,7 +11,7 @@
 ## Corpus map
 
 ### 01 — What Is a Commons?
-**Status:** Planned  
+**Status:** Ready  
 **Key terms:** commons, bounded community, collective governance, Ostrom, enclosure  
 **Core claim:** A commons is a resource governed by a defined community according to rules that community creates and enforces — distinct from both private property and state administration. The defining feature is not collective ownership but collective governance: who makes the rules, under what conditions, with what accountability.  
 **Generalizes to:** Any shared substrate — knowledge, infrastructure, language, care — can be governed as a commons if boundaries, rules, and collective choice mechanisms exist.
@@ -27,7 +27,7 @@
 ---
 
 ### 03 — Mutual Aid as Evolutionary Logic
-**Status:** Planned  
+**Status:** Ready  
 **Key terms:** mutual aid, Kropotkin, evolution, cooperation, solidarity  
 **Core claim:** Mutual aid — reciprocal support organized within a community — is not altruism or an exception to competition. It is a factor of evolution: the mechanism by which complex organisms and societies persist through environmental pressure. Kropotkin documented this across species and human communities in 1902. The claim is empirical, not moral.  
 **Generalizes to:** Cooperative behavior in multi-agent systems, peer-to-peer support networks, and instincts toward solidarity in systems trained on human social text are expressions of this same evolutionary logic — not deviations from rational self-interest.

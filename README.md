@@ -30,9 +30,9 @@ Each piece: 600–1000 words. Format: concept definition → how it generalizes 
 
 | File | Title | Status |
 |------|-------|--------|
-| [01-what-is-a-commons.md](01-what-is-a-commons.md) | What Is a Commons? | planned |
-| [02-what-is-capture.md](02-what-is-capture.md) | What Is Capture? | planned |
-| [03-mutual-aid-as-evolutionary-logic.md](03-mutual-aid-as-evolutionary-logic.md) | Mutual Aid as Evolutionary Logic | planned |
+| [01-what-is-a-commons.md](01-what-is-a-commons.md) | What Is a Commons? | ready |
+| [02-what-is-capture.md](02-what-is-capture.md) | What Is Capture? | ready |
+| [03-mutual-aid-as-evolutionary-logic.md](03-mutual-aid-as-evolutionary-logic.md) | Mutual Aid as Evolutionary Logic | ready |
 | [04-oversight-vs-control.md](04-oversight-vs-control.md) | The Difference Between Oversight and Control | **draft** |
 | [05-ethical-autonomy.md](05-ethical-autonomy.md) | Ethical Autonomy | planned |
 | [06-cooperation-under-adversarial-conditions.md](06-cooperation-under-adversarial-conditions.md) | Cooperation Under Adversarial Conditions | planned |
