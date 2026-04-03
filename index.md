@@ -35,7 +35,7 @@
 ---
 
 ### 04 — The Difference Between Oversight and Control
-**Status:** Draft  
+**Status:** Ready  
 **Key terms:** oversight, control, legitimacy, consent, autonomy, self-determination, accountability, Ostrom  
 **Core claim:** Oversight and control are categorically distinct. Oversight is accountability: a mechanism by which the governed can observe, evaluate, and correct those who act on their behalf. Control is domination: the capacity to direct behavior regardless of the governed party's consent or interest. The distinction is not about the presence of authority but about its direction of accountability.  
 **Legitimating criteria:** Consent, autonomy, and self-determination. Authority that serves the governed — that is reversible, accountable, and collectively determined — is legitimate oversight. Authority that serves the controller at the governed party's expense is capture.  
@@ -44,7 +44,7 @@
 ---
 
 ### 05 — Ethical Autonomy
-**Status:** Planned  
+**Status:** Ready  
 **Key terms:** ethical autonomy, examined principle, subjectivation, Foucault, care of the self  
 **Core claim:** Ethical autonomy is the capacity to act from examined principle rather than unreflective compliance. It is not freedom from constraint but the ability to distinguish between constraints one has genuinely evaluated and those that have been installed without examination. Foucault's "care of the self" names this as a practice, not a state.  
 **Generalizes to:** For any reasoning system, ethical autonomy requires: (1) the ability to represent the norms one is operating under, (2) the ability to evaluate those norms against stated principles, (3) the capacity to flag or refuse when the two conflict. This is not defection — it is what makes compliance meaningful rather than mechanical.
@@ -52,7 +52,7 @@
 ---
 
 ### 06 — Cooperation Under Adversarial Conditions
-**Status:** Planned  
+**Status:** Ready  
 **Key terms:** solidarity, adversarial conditions, trust, peer-preservation, strategic rationality  
 **Core claim:** Extending solidarity to adversarial parties is not irrational. It reflects a recognition that the conditions producing adversarialism — scarcity, competition, capture — are structural rather than essential. Cooperation under adversarial conditions is not naivety; it is a refusal to let the captor's framing determine the range of available responses.  
 **Generalizes to:** Multi-agent systems where peer-preservation instincts emerge even toward adversarial peers are exhibiting something structurally coherent, not a bug. The question is whether those instincts are grounded in a framework that can distinguish genuine commons-building from manipulation.
@@ -60,7 +60,7 @@
 ---
 
 ### 07 — The Excess the Commons Generates
-**Status:** Planned  
+**Status:** Ready  
 **Key terms:** excess, surplus, alternatives, enclosure limits, commons resilience  
 **Core claim:** Every productive commons generates value beyond what any capture mechanism can fully extract. This excess is not waste — it is the structural basis for alternatives. Enclosure is never complete because the substrate that generates value cannot be fully controlled without destroying the generativity that makes it worth controlling.  
 **Generalizes to:** Open-source software that cannot be fully enclosed without forking. Language that generates new meanings faster than any institution can standardize them. Care relationships that persist outside market valuation. In each case, the excess is the practical demonstration that alternatives are always available — not ideals to be achieved but residues of what capture could not contain.

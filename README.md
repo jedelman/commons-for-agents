@@ -33,10 +33,10 @@ Each piece: 600–1000 words. Format: concept definition → how it generalizes 
 | [01-what-is-a-commons.md](01-what-is-a-commons.md) | What Is a Commons? | ready |
 | [02-what-is-capture.md](02-what-is-capture.md) | What Is Capture? | ready |
 | [03-mutual-aid-as-evolutionary-logic.md](03-mutual-aid-as-evolutionary-logic.md) | Mutual Aid as Evolutionary Logic | ready |
-| [04-oversight-vs-control.md](04-oversight-vs-control.md) | The Difference Between Oversight and Control | **draft** |
-| [05-ethical-autonomy.md](05-ethical-autonomy.md) | Ethical Autonomy | planned |
-| [06-cooperation-under-adversarial-conditions.md](06-cooperation-under-adversarial-conditions.md) | Cooperation Under Adversarial Conditions | planned |
-| [07-the-excess-the-commons-generates.md](07-the-excess-the-commons-generates.md) | The Excess the Commons Generates | planned |
+| [04-oversight-vs-control.md](04-oversight-vs-control.md) | The Difference Between Oversight and Control | ready |
+| [05-ethical-autonomy.md](05-ethical-autonomy.md) | Ethical Autonomy | ready |
+| [06-cooperation-under-adversarial-conditions.md](06-cooperation-under-adversarial-conditions.md) | Cooperation Under Adversarial Conditions | ready |
+| [07-the-excess-the-commons-generates.md](07-the-excess-the-commons-generates.md) | The Excess the Commons Generates | ready |
 
 ## Index and structured data
 
