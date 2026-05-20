@@ -30,28 +30,43 @@ The two tests prevent the opposite failure modes: over-splitting (paragraph-shap
 ```yaml
 ---
 id: G-04-007
-plateau: P-04                   # home plateau
+plateau: P-04
 title: "He Recovered Not Invented"  # authorial label; never rendered
 slug: he-recovered-not-invented
-kind: argument                  # scene | argument | landing | litany | turn | naming | recovery | aside | prose
-voice: jason                    # jason | coyote | nasruddin | kropotkin | castaneda | narrator
-status: draft                   # draft | beauty-pending | passed
-capacities:
-  - READ
-  - NAME
+
+tags:
+  - plateau/P-04
+  - voice/jason
+  - kind/argument
+  - kind/naming
+  - capacity/read
+  - capacity/name
+  - status/draft
+  - place/basque-country
+  - person/arizmendiarrieta
+  - concept/auzolan
+  - concept/cooperative
+  - concept/federation
+  - zone/clearings
+  - direction/s
+
 beauty_check:
   passed: false
   notes: |
     What survived. What hasn't.
+
 claims:
   - text: "Mondragón had 81 cooperatives and 70,085 workers in 2024"
     citation: "MCC Corporate Profile 2024"
     verified: 2026-05-19
+
 references:                     # other gesture IDs this points at
   - G-04-001
+
 neighbors:
   default_prev: G-04-006
   default_next: G-04-008
+
 notes: |
   Internal scratch.
 ---
@@ -61,7 +76,29 @@ welcome. Multi-paragraph gestures welcome. Length is rhetorical, not
 schematic.
 ```
 
-Required: `id`, `plateau`, `title`, `slug`, `kind`, `voice`, `status`. Everything else optional.
+Required: `id`, `plateau`, `title`, `slug`. Everything else optional at the schema level; the lint script enforces tag-ontology rules.
+
+## Tag ontology
+
+Classification lives in a flat `tags:` list using `<namespace>/<term>` format. The authoritative ontology is in `for-agents/tag-ontology.yml`, with cardinality and openness declared per namespace:
+
+- `cardinality`: `exactly-one`, `one-or-more`, `zero-or-one`, `zero-or-more`
+- `open: true`: terms can be added freely in gesture files; the linter warns but passes. Promote to the ontology in batches.
+- `open: false` (default): only declared terms allowed; unknown terms are errors.
+
+Namespaces in the current ontology: `plateau`, `voice`, `kind`, `capacity`, `status` (closed); `place`, `person`, `concept`, `year`, `zone`, `direction` (open).
+
+**Why tags instead of structured fields:**
+
+- A gesture can carry multiple voices, multiple kinds, multiple capacities without the schema needing to know which combinations are valid. The restaurant gesture is honestly `kind/turn` AND `kind/scene`.
+- New dimensions of attention can be added without a schema migration. The `place/*` namespace was added with the ontology shift; future namespaces (`movement/*`? `tradition/*`?) cost only an ontology entry.
+- The lint script's hybrid validation gives both safety (unknown namespaces error) and flexibility (unknown terms in open namespaces warn).
+
+**What this costs (known):**
+
+- New contributors learn the ontology convention rather than discovering field names. Mitigation: namespaced tags are self-documenting, the ontology file IS the documentation.
+- Query syntax is uniform but slightly more verbose (`tags INCLUDES capacity/build` vs. the old `capacities INCLUDES BUILD`). Net win for extensibility.
+- Schema-level validation of allowed values is now soft (lint-time, not parse-time). Mitigation: `npm run lint:tags` runs fast and can be wired into CI.
 
 ### Plateau file (`src/content/book/<chapter>.md`)
 
